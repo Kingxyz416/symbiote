@@ -13,6 +13,7 @@ public class inthrd  {
         Thread t2 = new Thread(() -> System.out.println("my thread ") );
         t2.start();
         t.join();
+        t2.isAlive();
         System.out.println("mian done");
         
         
