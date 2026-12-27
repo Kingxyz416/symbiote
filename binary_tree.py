@@ -10,7 +10,7 @@ thirdNode=Node(3)
 fourthNode=Node(4)
 fifthNode=Node(5)
 
-firstNode.left = secondNode
+firstNode.left = secondNode 
 firstNode.right=thirdNode
 secondNode.left=fourthNode
 secondNode.right=fifthNode
